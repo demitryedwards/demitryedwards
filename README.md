@@ -5,7 +5,7 @@
 I’m a Software Engineer with a strong interest in building practical, user-focused web applications.  
 I enjoy working across the stack, collaborating with others, and solving real-world problems with clean, maintainable code.
 
-- 🏗️ Current application: A platform to empower communities to connect and thrive in a decolonized digital world.
+- 🏗️ Current application: Resource sharing application for users to stay connected
 - 🖥️ Developer: <a href="https://www.demitryedwards.com/">Portfolio</a>
 - 🪴 Recently deployed: <a href="https://petite-leaf.vercel.app/">Petite Leaf</a> - An e-commerce web application for plant lovers.
 - 👩🏾‍💻 Currently learning: CouchDB, Express
